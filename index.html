@@ -1,113 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071b3a">
-  <meta name="description" content="Another Year, Another Chapter — a birthday reflection, wishlist and a space to share feedback.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Another year, another chapter. A personal reflection on life, lessons, gratitude and the year ahead.">
   <title>Another Year, Another Chapter</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <nav class="nav wrap">
-      <a class="brand" href="#">ANOTHER CHAPTER<span>.</span></a>
-      <a class="nav-link" href="#reflection">The reflection</a>
+  <header class="hero" id="top">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#top">A NEW CHAPTER<span>.</span></a>
+      <a class="nav-link" href="#reflection">Read my reflection <span aria-hidden="true">↘</span></a>
     </nav>
     <div class="hero-content wrap">
-      <p class="eyebrow">15 DECEMBER · A PERSONAL MILESTONE</p>
-      <h1>Another Year,<br><em>Another Chapter.</em></h1>
-      <p class="hero-copy">A moment to pause, reflect, give thanks and look ahead.</p>
-      <a class="text-link light-link" href="#reflection">Read my reflection <span>↓</span></a>
+      <p class="eyebrow light">15 DECEMBER 2026 <span class="eyebrow-line"></span> A PERSONAL REFLECTION</p>
+      <h1>Another year.<br><em>Another chapter.</em></h1>
+      <p class="hero-subtitle">A year of lessons, grace, gratitude<br class="desktop-only"> and becoming.</p>
+      <a class="text-link light-link" href="#reflection">Scroll to explore <span aria-hidden="true">↓</span></a>
     </div>
-    <div class="hero-mark" aria-hidden="true">15</div>
+    <div class="hero-bottom wrap">
+      <span>15.12.2026</span>
+      <span>STILL LEARNING. STILL BECOMING.</span>
+    </div>
   </header>
 
   <main>
-    <section class="intro-section section wrap" id="reflection">
-      <div class="section-kicker">01 / THE REFLECTION</div>
-      <div class="intro-grid">
-        <div class="portrait-frame">
-          <img src="images/profile.jpg" alt="Portrait" onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
-          <span class="image-placeholder">Your portrait<br><small>Add images/profile.jpg</small></span>
-        </div>
-        <article class="reflection">
-          <p class="eyebrow blue">A NOTE TO SELF</p>
-          <h2>Grateful for the journey.<br><em>Ready for what comes next.</em></h2>
-          <p>Another year has come around, and I have a lot to be thankful for. It has not been a year where everything went according to plan. Some goals remain unfinished, some plans took longer than expected, and there were moments when the road felt uncertain.</p>
-          <p>Through it all, I am reminded to hold on to God, to remain grateful in every circumstance, and to keep showing up. I am learning that growth is not always loud or visible. Sometimes it is found in the lessons, the quiet decisions, and the willingness to begin again.</p>
-          <p>I also recognise that I have not always been as reliable as I should have been. There were commitments I missed, deadlines I did not meet, and moments when I could have communicated better. I take responsibility for that. To anyone I may have disappointed, I am genuinely sorry. I do not want to make excuses; I want to do better.</p>
-          <p>To God, my family, friends, clients, colleagues and everyone who has supported, encouraged or stood by me, thank you. Your prayers, kindness, patience and support have mattered more than you may realise.</p>
-          <p>As I look towards a new year, I want to be more intentional about showing up, taking up space and allowing my work and voice to be seen. I look forward to growing in faith, relationships and work, building with greater discipline, and sailing into new waters with courage.</p>
-          <p class="closing-line">Here is to another year of becoming.</p>
+    <section class="reflection section wrap" id="reflection">
+      <div class="section-kicker"><span>01</span><span>LOOKING BACK</span></div>
+      <div class="reflection-layout">
+        <aside class="side-note">
+          <p class="side-note-large">A moment<br>to pause.</p>
+          <p class="side-note-small">To reflect on where I've been, appreciate where I am, and make room for what comes next.</p>
+        </aside>
+        <article class="prose">
+          <h2>Another Year,<br><em>Another Chapter</em></h2>
+          <p>As I look back on another year of life, I find myself with mixed feelings.</p>
+          <p>This year wasn't exactly what I imagined it would be. It came with its own lessons, unexpected turns, difficult moments and experiences that challenged me in ways I didn't anticipate.</p>
+          <p>There were things I hoped to accomplish that didn't quite happen. There were moments I wish I had handled differently, expectations I couldn't meet and times when the journey felt a lot slower than I wanted it to be.</p>
+          <p>But one thing I don't want to do as I reflect on this year is overlook the ways I may have fallen short of the expectations people had of me.</p>
+          <p>I know I haven't been as reliable as I used to be. There were commitments I didn't fulfil as expected, deadlines I missed, deliveries that took much longer than they should have and promises I couldn't keep within the time I had given.</p>
+          <p>I recognise that behind every commitment is someone's time, trust and expectation. I understand that delays, poor communication and not following through can be frustrating and disappointing, especially for those who trusted me to deliver.</p>
+          <p>To everyone who experienced this side of me this year, I sincerely apologise. If I disappointed you, kept you waiting, failed to meet an expectation or didn't show up as I should have, I am genuinely sorry.</p>
+          <p>I don't want to make excuses or pretend those things didn't happen. Whatever the circumstances may have been, I take responsibility for my part in them. I don't take your patience, understanding, trust or support for granted.</p>
+          <p>I know that trust is built through consistency, not just words. I cannot change how some things turned out this year, but I can learn from them and make a conscious effort to do better. I want to be more intentional, responsible, communicative and dependable. I want my actions to reflect the value I place on the people who trust and believe in me.</p>
+          <p>Beyond everything that didn't go as planned, I am still grateful. Grateful to God for the gift of life, for His grace and for the strength to keep going. Grateful for my family, friends and everyone who has been part of my journey in one way or another. For the conversations, the encouragement, the opportunities, the memories and even the little moments that might have seemed ordinary at the time.</p>
+          <p>If there is anything this year has reminded me of, it is the importance of holding on to God, regardless of what life looks like. I've learned that gratitude shouldn't be dependent on how well things are going. There is still so much to be thankful for, even when some prayers are yet to be answered, some plans are yet to work out and some parts of life remain uncertain.</p>
+          <p>I've also learned the importance of showing up. Showing up when the motivation isn't there. Showing up when progress seems slow. Showing up even when things aren't going according to plan. Not every effort will produce immediate results, and not every step will feel significant, but there is something valuable about continuing to try, remaining faithful to the process and refusing to give up on becoming a better person.</p>
+          <p>I am still learning. I still have a lot of growing to do, and I don't have everything figured out. But I am grateful for the lessons, the grace to keep going and the opportunity to do things better.</p>
+          <p>As I step into another year, I am looking forward to what lies ahead. I want to show up more, take up more space, embrace opportunities and be more intentional about the person I am becoming.</p>
+          <p>I want to put myself out there, share more of my journey, grow my personal brand and become more visible in the spaces where I hope to make a difference. I want to explore new possibilities, sail new waters, venture into unfamiliar territories and give myself room to experience things beyond what I already know.</p>
+          <p>I want to grow in my faith, relationships, work and the way I live my life. I want to be more present, more courageous, more consistent and more intentional. I don't want to spend another year waiting for everything to be perfect before I take action.</p>
+          <p>I know there will be uncertainties, challenges and things I cannot predict. But I am stepping into this new chapter with faith, gratitude, renewed determination and hope for what is possible.</p>
+          <p>I may not be exactly where I hoped to be at this point in my life, but I am thankful to still be here, still learning, still growing and still becoming.</p>
+          <p>Here's to another year of life, growth, new experiences, meaningful relationships and better days ahead.</p>
+          <p class="closing-line">Another year. Another chapter.<br>And so much more to become.</p>
         </article>
       </div>
     </section>
 
-    <section class="memories-section section">
-      <div class="wrap">
-        <div class="section-kicker">02 / MOMENTS ALONG THE WAY</div>
-        <div class="section-heading">
-          <h2>A few frames<br><em>from the journey.</em></h2>
-          <p>Small moments, meaningful memories.</p>
-        </div>
-        <div class="memory-grid">
-          <figure><img src="images/memory-1.jpg" alt="A memory from the year" onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';"><figcaption>01 — A moment to remember</figcaption><span class="image-placeholder">Add images/memory-1.jpg</span></figure>
-          <figure><img src="images/memory-2.jpg" alt="A memory from the year" onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';"><figcaption>02 — Along the way</figcaption><span class="image-placeholder">Add images/memory-2.jpg</span></figure>
-          <figure><img src="images/memory-3.jpg" alt="A memory from the year" onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';"><figcaption>03 — More to come</figcaption><span class="image-placeholder">Add images/memory-3.jpg</span></figure>
-        </div>
-      </div>
+    <section class="photo-break" aria-label="A personal photograph">
+      <img src="images/profile.jpg" alt="A personal photograph" onerror="this.parentElement.classList.add('photo-empty'); this.remove();">
+      <div class="photo-caption">A little more life. A little more becoming.</div>
     </section>
 
-    <section class="wishlist-section section wrap" id="wishlist">
-      <div class="section-kicker">03 / A LITTLE WISHLIST</div>
-      <div class="section-heading">
-        <h2>If you are thinking<br><em>of getting me something...</em></h2>
-        <p>Your presence, prayers and kind words mean a lot. If you would also like to gift something, here are a few ideas.</p>
-      </div>
-      <ol class="wishlist">
-        <li><span class="number">01</span><span>A sincere and intentional word of prayer</span><span class="wish-note">Most meaningful</span></li>
-        <li><span class="number">02</span><span>A bucket of KFC</span></li>
-        <li><span class="number">03</span><span>A smart jacket</span></li>
-        <li><span class="number">04</span><span>White sneakers</span></li>
-        <li><span class="number">05</span><span>Hollyland Lark M2S microphone</span></li>
-        <li><span class="number">06</span><span>Sony A7 IV + Sigma 24–70mm F2.8 DG DN II lens</span></li>
-        <li><span class="number">07</span><span>DJI Mini 5 Pro Drone — Fly More Combo</span></li>
-      </ol>
-    </section>
-
-    <section class="cash-section section">
-      <div class="wrap cash-grid">
+    <section class="gratitude section wrap" id="gratitude">
+      <div class="section-kicker"><span>02</span><span>WITH GRATITUDE</span></div>
+      <div class="gratitude-grid">
+        <h2>Above all,<br><em>I'm grateful.</em></h2>
         <div>
-          <div class="section-kicker light-kicker">04 / CASH GIFTS</div>
-          <h2>Prefer to give<br><em>cash?</em></h2>
-          <p>Cash gifts are also appreciated. Thank you for being part of this new chapter.</p>
+          <p class="lead">For life. For grace. For the people who stayed, the people who showed up, and the moments that reminded me that there is still so much good to hold on to.</p>
+          <p>To my family, friends and everyone who has been part of my journey, thank you. Your kindness, encouragement, patience, prayers and presence have meant more than you may know.</p>
+          <p>And to God, thank You for another year, for the strength to keep going and for grace through every season.</p>
         </div>
-        <div class="bank-card">
-          <span class="bank-label">TRANSFER DETAILS</span>
-          <div class="bank-row"><span>Bank</span><strong>OPay</strong></div>
-          <div class="bank-row"><span>Account name</span><strong>Ikechukwu Patrick Neife</strong></div>
-          <div class="bank-row"><span>Account number</span><strong id="account-number">9072337874</strong></div>
-          <button class="copy-button" id="copy-account" type="button">Copy account number</button>
-          <p class="copy-status" id="copy-status" aria-live="polite"></p>
-        </div>
+      </div>
+      <div class="memory-strip">
+        <img src="images/memory-1.jpg" alt="A memory from the year" onerror="this.classList.add('missing-image'); this.alt='Add memory-1.jpg to the images folder';">
+        <img src="images/memory-2.jpg" alt="A memory from the year" onerror="this.classList.add('missing-image'); this.alt='Add memory-2.jpg to the images folder';">
+        <img src="images/memory-3.jpg" alt="A memory from the year" onerror="this.classList.add('missing-image'); this.alt='Add memory-3.jpg to the images folder';">
       </div>
     </section>
 
-    <section class="feedback-section section wrap">
-      <div class="section-kicker">05 / YOUR WORDS MATTER</div>
+    <section class="wishlist section" id="wishlist">
+      <div class="wrap">
+        <div class="section-kicker"><span>03</span><span>A LITTLE BIRTHDAY WISHLIST</span></div>
+        <div class="wishlist-heading">
+          <h2>A few things<br><em>I'd love.</em></h2>
+          <p>Having you think of me is already a gift. But if you're considering getting me something, here's a little list.</p>
+        </div>
+        <div class="wish-group">
+          <p class="group-label">MORE THAN A GIFT</p>
+          <div class="wish-item"><span class="wish-number">01</span><span>A sincere and intentional word of prayer for me</span><span class="wish-mark">♡</span></div>
+        </div>
+        <div class="wish-group">
+          <p class="group-label">THE LITTLE THINGS</p>
+          <div class="wish-item"><span class="wish-number">02</span><span>A bucket of KFC</span><span class="wish-mark">↗</span></div>
+          <div class="wish-item"><span class="wish-number">03</span><span>A smart jacket</span><span class="wish-mark">↗</span></div>
+          <div class="wish-item"><span class="wish-number">04</span><span>White sneakers</span><span class="wish-mark">↗</span></div>
+          <div class="wish-item"><span class="wish-number">05</span><span>Ego (Cash Gift)</span><span class="wish-mark">↗</span></div>
+        </div>
+        <div class="wish-group">
+          <p class="group-label">FOR THE CREATIVE</p>
+          <div class="wish-item"><span class="wish-number">06</span><span>Hollyland Lark M2S Microphone</span><span class="wish-mark">↗</span></div>
+          <div class="wish-item"><span class="wish-number">07</span><span>Sony A7 IV with Sigma 24–70mm F2.8 DG DN II lens</span><span class="wish-mark">↗</span></div>
+          <div class="wish-item"><span class="wish-number">08</span><span>DJI Mini 5 Pro Drone, Fly More Combo</span><span class="wish-mark">↗</span></div>
+        </div>
+        <p class="wishlist-footnote">Please don't feel pressured. Your kind words and prayers are gifts too.</p>
+      </div>
+    </section>
+
+    <section class="feedback section wrap" id="feedback">
+      <div class="section-kicker"><span>04</span><span>ROOM TO GROW</span></div>
       <div class="feedback-grid">
         <div>
-          <h2>Help me grow<br><em>with intention.</em></h2>
+          <h2>Help me<br><em>become better.</em></h2>
+          <p class="lead">I believe growth also comes from being willing to listen. I'd appreciate your honest thoughts as I step into another year.</p>
+          <p>You can be kind, but please be honest. I am open to hearing what I may not always notice about myself.</p>
+          <p class="privacy-note"><span class="privacy-dot"></span> This form is intended to be anonymous. No name or email field is requested.</p>
         </div>
+        <div class="feedback-panel">
+          <p class="form-intro">A few questions I'd love you to answer:</p>
+          <ol class="question-list">
+            <li>What do you genuinely appreciate about me?</li>
+            <li>What do you think I need to improve?</li>
+            <li>What is one thing you wish I would do differently?</li>
+            <li>What advice would you give me as I enter another year?</li>
+          </ol>
+          <a class="button button-dark" id="feedback-link" href="#" target="_blank" rel="noopener">Leave an anonymous message <span>↗</span></a>
+          <p class="form-note" id="feedback-note">The feedback form link will be connected before the website is published.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cash-gifts section">
+      <div class="wrap cash-layout">
         <div>
-          <p>This year has given me a lot to think about, and I know there is still room to learn and become better. If we have crossed paths, worked together, shared a moment or simply stayed connected, I would value your honest feedback.</p>
-          <p>Your thoughts can help me see what I may have missed, understand how I can do better, and approach the next year with more clarity. Please be sincere. I will receive your words with an open mind.</p>
-          <a class="button-link" id="feedback-link" href="#" target="_blank" rel="noopener">Share your feedback <span>↗</span></a>
-          <p class="form-note">Feedback form opens separately. Responses are handled according to the settings on the form.</p>
+          <div class="section-kicker light-kicker"><span>05</span><span>IF YOU'D LIKE TO GIFT</span></div>
+          <h2>Your kindness<br><em>means a lot.</em></h2>
+          <p>Whether it's a gift, a prayer, a kind message or financial support, I genuinely appreciate the thought. Please only give if you want to and are able to.</p>
+        </div>
+        <div class="bank-card">
+          <p class="bank-label">CASH GIFTS</p>
+          <div class="bank-row"><span>Bank</span><strong>OPay</strong></div>
+          <div class="bank-row"><span>Account name</span><strong>Ikechukwu Patrick Neife</strong></div>
+          <div class="bank-row account-row"><span>Account number</span><strong id="account-number">9072337874</strong></div>
+          <button class="button button-light" id="copy-account" type="button">Copy account number <span>▣</span></button>
+          <p class="copy-status" id="copy-status" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -115,9 +157,11 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>ANOTHER YEAR. ANOTHER CHAPTER.</p>
-      <span>With gratitude — 15 December</span>
-      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+      <p class="footer-overline">15 DECEMBER 2026</p>
+      <h2>Thank you for being<br><em>part of my story.</em></h2>
+      <p>Here's to life, grace and everything still becoming.</p>
+      <a class="text-link light-link" href="#top">Back to the beginning ↑</a>
+      <div class="footer-bottom"><span>ANOTHER YEAR. ANOTHER CHAPTER.</span><span>© 2026</span></div>
     </div>
   </footer>
   <script src="script.js"></script>
