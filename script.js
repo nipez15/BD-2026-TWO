@@ -1,5 +1,5 @@
 // Add your Google Forms responder URL below.
-const GOOGLE_FORM_URL = "PASTE_YOUR_GOOGLE_FORM_RESPONDER_URL_HERE";
+const GOOGLE_FORM_URL = "https://forms.gle/aWputWisU8E76KaW8";
 
 const feedbackLink = document.getElementById("feedback-link");
 if (feedbackLink) {
